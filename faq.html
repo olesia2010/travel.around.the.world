@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head> 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Поради</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Поради для туристів</h1></header>
+<nav>
+<a href="index.html">Головна</a>
+<a href="about.html">Про мене</a>
+<a href="gallery.html">Галерея</a>
+<a href="contacts.html">Контакти</a>
+<a href="faq.html">Поради</a>
+</nav>
+
+<main>
+<h2>Корисні поради</h2>
+<ul>
+<li>Плануйте бюджет заздалегідь</li>
+<li>Завжди майте копії документів</li>
+<li>Вивчіть базові фрази мови країни</li>
+</ul>
+<img src="images/канада.jpg" width="300">
+<h2>Часті запитання</h2>
+
+<details>
+<summary>Що брати в подорож?</summary>
+
+<p>
+Документи, гроші, аптечку, зарядні пристрої та зручний одяг.
+</p>
+</details>
+
+<details>
+<summary>Як знайти дешеві квитки?</summary>
+
+<p>
+Купуйте квитки заздалегідь та користуйтеся сайтами порівняння цін.
+</p>
+</details>
+
+<details>
+<summary>Що робити у разі втрати документів?</summary>
+
+<p>
+Звернутися до поліції та консульства своєї країни.
+</p>
+</details>
+</main>
+
+<footer><p>Безпечних подорожей!</p></footer>
+<script>
+
+console.log("Сайт працює правильно!");
+
+</script>
+<script>
+// 1. Знаходимо кнопку та корпус сторінки (body)
+const themeBtn = document.getElementById('theme-toggle');
+const bodyElement = document.body;
+// 2. Створюємо функцію, яка буде спрацьовувати при кліку
+themeBtn.addEventListener('click', () => {
+// Метод toggle додає клас, якщо його немає, і видаляє, якщо він є
+bodyElement.classList.toggle('dark-theme');
+// 3. Змінюємо іконку на кнопці залежно від теми
+if (bodyElement.classList.contains('dark-theme')) {
+themeBtn.innerText = '☀'; // Сонце для перемикання на світлу
+} else {
+themeBtn.innerText = '☾'; // Місяць для перемикання на темну
+}
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+:root {
+    --bg-color: #f4f9ff;
+    --main-color:#3CB371;
+    --text-color: #000000;
+    --nav-color: #2E8B57;
+    --card-color: #ACE1AF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: '̤Playfair Display',;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--main-color);
+    color: #000000;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: var(--nav-color);
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 8px;
+
+    transition: all 0.3s ease;
+}
+nav a:hover {
+    background-color: #006400;
+    color: var(--main-color);
+
+    transform: scale(1.08);
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+nav a:hover {
+    color: yellow;
+}
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: var(--card-color);
+    border-radius: 10px;
+}
+
+h1, h2 {
+    margin-bottom: 15px;
+}
+
+p, li {
+    margin-bottom: 10px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+footer {
+    background-color: var(--main-color);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Адаптивність */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+}
+main {
+    animation: fadeIn 1s ease;
+}
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+details {
+    background: #eef6ff;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+}
+details:hover {
+    transform: scale(1.02);
+}
+summary {
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 18px;
+}
+:root {
+--bg-color: #f9fcfb; /* Фон сторінки */
+--text-color: #333333; /* Колір тексту */
+--header-bg: #ffffff; /* Фон шапки */
+--card-bg: #ffffff; /* Фон карток */
+--border-color: #e0e0e0;
+}
+/* 2. Описуємо, як ці ж змінні мають змінитися для темної теми */
+body.dark-theme {
+--bg-color: #042806; /* Темний, майже чорний */
+--text-color: #157a13; /* Світло-сірий текст */
+--header-bg: #114f20; /* Темна шапка */
+--card-bg: #1f1f1f; /* Темні картки */
+--border-color: #333333;
+}
+/* 3. ТЕПЕР ВАЖЛИВО: Замінюємо старі кольори на змінні по всьому файлу, замінимо блок body */
+body {
+background-color: var(--bg-color);
+color: var(--text-color);
+transition: background 0.3s, color 0.3s; /* Щоб перемикання було плавним */
+}
+.site-header {
+background-color: var(--header-bg);
+/* ... інші ваші стилі ... */
+}
+.theme-btn {
+background: none;
+border: 2px solid #27ae60;
+border-radius: 50%;
+width: 40px;
+height: 40px;
+cursor: pointer;
+font-size: 20px;
+display: flex;
+align-items: center;
+justify-content: center;
+transition: 0.3s;
+}
+.theme-btn:hover {
+transform: scale(1.1);
+background-color: rgba(39, 174, 96, 0.1);
+}

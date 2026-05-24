@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Галерея</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Фотогалерея</h1></header>
+<nav>
+<a href="index.html">Головна</a>
+<a href="about.html">Про мене</a>
+<a href="gallery.html">Галерея</a>
+<a href="contacts.html">Контакти</a>
+<a href="faq.html">Поради</a>
+</nav>
+
+<main>
+<h2>Мої подорожі</h2>
+<p>Площа Іспанії (Севілья) побудована трохи більше століття тому спеціально для проведення Іберо-Американської виставки. Вона була оформлена під старовину, в прекрасному стилі мудехар, з великою кількістю елементів ажурно синьо-білого розпису. Від овального острівця площі через канал прокладені 4 мости, що ведуть до оточуючих будівель </p>
+<img src="images/spain.jpg" width="300">
+<p>Найвідоміший та найвпізнаваніший символ Париж, місце паломництва туристів з усього світу. Ейфелева вежа являє собою металеву конструкцію 324 метра у висоту з ліфтами, оглядовим майданчиком, ресторанами та маяком на вершині. Вона була побудована Густавом Ейфелем і спочатку просто була воротами  на територію Всесвітньої виставки 1900 року.</p>
+<img src="images/france.jpg" width="300">
+<p></p>
+</main>
+
+<footer><p>Галерея подорожей</p></footer>
+<script>
+
+console.log("Сайт працює правильно!");
+
+</script>
+<script>
+// 1. Знаходимо кнопку та корпус сторінки (body)
+const themeBtn = document.getElementById('theme-toggle');
+const bodyElement = document.body;
+// 2. Створюємо функцію, яка буде спрацьовувати при кліку
+themeBtn.addEventListener('click', () => {
+// Метод toggle додає клас, якщо його немає, і видаляє, якщо він є
+bodyElement.classList.toggle('dark-theme');
+// 3. Змінюємо іконку на кнопці залежно від теми
+if (bodyElement.classList.contains('dark-theme')) {
+themeBtn.innerText = '☀'; // Сонце для перемикання на світлу
+} else {
+themeBtn.innerText = '☾'; // Місяць для перемикання на темну
+}
+});
+</script>
+</body>
+</html>
